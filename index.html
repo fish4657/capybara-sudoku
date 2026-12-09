@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>猫咪数独 · 无广告版</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <!-- 顶部栏 -->
+  <header id="topbar">
+    <button id="btn-back" class="icon-btn" title="关卡选择">☰</button>
+    <img id="logo" src="assets/img/logo.png" alt="猫咪数独">
+    <div id="hearts" title="生命"></div>
+  </header>
+
+  <!-- 规则提示 -->
+  <div id="rules" class="card hidden">
+    <div class="rules-title">怎么玩？</div>
+    <ul>
+      <li>每 <b>行</b>、每 <b>列</b>、每个 <b>颜色区域</b> 恰好放一只猫 🐱</li>
+      <li>猫和猫之间<b>不能对角相邻</b></li>
+      <li><b>单击</b>格子标 ✕（排除），<b>双击</b>抓猫，<b>滑动</b>连打一排 ✕</li>
+      <li>放错猫会扣一条命，共 <b>3 条</b></li>
+    </ul>
+    <button id="btn-rules-close" class="primary">开始玩</button>
+  </div>
+
+  <!-- 关卡信息 -->
+  <div id="level-bar">
+    <span id="level-label">第 1 关</span>
+  </div>
+
+  <!-- 棋盘 -->
+  <main id="board-wrap">
+    <div id="board"></div>
+  </main>
+
+  <!-- 底部操作 -->
+  <footer id="toolbar">
+    <button id="btn-hint" class="tool-btn" title="提示一个正确位置">💡 提示</button>
+    <button id="btn-rules-open" class="tool-btn" title="规则">❓</button>
+  </footer>
+
+  <!-- 弹层 -->
+  <div id="overlay" class="hidden">
+    <div class="modal">
+      <div id="modal-body"></div>
+    </div>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
